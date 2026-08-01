@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Hamza 👋
 
-<!--
-**hamzaquazi/hamzaquazi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student passionate about building AI-powered software and modern web applications.
 
-Here are some ideas to get you started:
+### Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Artificial Intelligence
+- Computer Vision
+- Machine Learning
+- Full-Stack Development
+
+### Technologies
+
+Python • PyTorch • TensorFlow • Flask • JavaScript • Git
+
+### Connect
+
+- 🌐 [Portfolio](https://hamzaquazi.vercel.app)
+- 💼 [LinkedIn](https://linkedin.com/in/hamza-quazi)
