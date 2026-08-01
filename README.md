@@ -15,5 +15,6 @@ Python • PyTorch • TensorFlow • Flask • JavaScript • Git
 
 ### Connect
 
-- 🌐 [Portfolio](https://hamzaquazi.vercel.app)
 - 💼 [LinkedIn](https://linkedin.com/in/hamza-quazi)
+
+- 🌐 [Portfolio](https://hamzaquazi.vercel.app)
